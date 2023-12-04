@@ -31,8 +31,6 @@ atendam aos critérios especificados.
 erros durante o cadastro.
 * Opção para alterar dados de cadastro: Após o cadastro, permitir que os
 usuários possam atualizar suas informações, como nome, e-mail, etc.
-* Opção para exclusão de conta: Oferecer a possibilidade de exclusão da conta
-para usuários que desejam encerrar sua participação no sistema.
 
 ## Tela de Login:
 * Descrição: Desenvolvimento de uma interface para permitir que usuários
@@ -72,10 +70,13 @@ Fica definido que o grupo utilizará uma branch por sprint, na qual serão commi
 
 ### Sprint 2:
 - Foi implementada e configurada a gema `devise`, que será usada para gerenciamento de autenticação e cadastro na plataforma
+- Foi criado um app react para renderizar os componentes utilizados nas telas de cadastro e login
+- Ainda não foi possível configurar corretamente o `tailwind` para estilizar os componentes do frontend
 - Foram resolvidas com sucesso as issues [#1](https://github.com/andredfs/ide-experimentador-grupo-4/issues/1), [#4](https://github.com/andredfs/ide-experimentador-grupo-4/issues/4), [#5](https://github.com/andredfs/ide-experimentador-grupo-4/issues/5) e [#6](https://github.com/andredfs/ide-experimentador-grupo-4/issues/6). Portanto, é possível a um usuário se cadastrar na plataforma, fazer login, redefinir sua senha e fazer logout.
 - Foi criado o [board no Zenhub](https://app.zenhub.com/workspaces/engineering-team-656d03e23b91290028f1d2dc?invite=KRQk5gpH11C1rRrA2cBdUYhV) para documentar o andamento do projeto
 - Não foi possível implementar os testes RSpec para as funcionalidades desenvolvidas devido a erros no Capybara enfrentados por todos os grupos
 
 ### Próximos passos
+- Corrigir a configuração do tailwind e estilizar corretamente as páginas de acordo com o Figma
 - Resolver a configuração das ferramentas de testes para que seja possível implementar os testes unitários
 - Finalizar a implementação das issues [#2](https://github.com/andredfs/ide-experimentador-grupo-4/issues/2), [#3](https://github.com/andredfs/ide-experimentador-grupo-4/issues/3) e [#7](https://github.com/andredfs/ide-experimentador-grupo-4/issues/7)
