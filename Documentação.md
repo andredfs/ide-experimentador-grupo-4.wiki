@@ -79,4 +79,4 @@ Fica definido que o grupo utilizará uma branch por sprint, na qual serão commi
 ### Próximos passos
 - Corrigir a configuração do tailwind e estilizar corretamente as páginas de acordo com o Figma
 - Resolver a configuração das ferramentas de testes para que seja possível implementar os testes unitários
-- Finalizar a implementação das issues [#2](https://github.com/andredfs/ide-experimentador-grupo-4/issues/2), [#3](https://github.com/andredfs/ide-experimentador-grupo-4/issues/3) e [#7](https://github.com/andredfs/ide-experimentador-grupo-4/issues/7)
+- Finalizar a implementação das issues [#3](https://github.com/andredfs/ide-experimentador-grupo-4/issues/3) e [#7](https://github.com/andredfs/ide-experimentador-grupo-4/issues/7)
