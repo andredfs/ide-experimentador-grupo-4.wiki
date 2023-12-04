@@ -13,6 +13,12 @@
 
 As features de "Tela de Cadastro e Login" desenvolvidas e implementadas, que tem como objetivo as funcionalidades essenciais para o registro e autenticação de usuários.
 
+## Pacotes utilizados
+
+Para a realização da autenticação e cadastro, utilizamos a "gema" [Devise](https://github.com/heartcombo/devise/), implementada em Rails baseada no pacote [Warden](https://github.com/wardencommunity/warden). 
+
+A Devise permite a implementação do backend de todos os requisitos de cadastro e login. 
+
 ## Tela de Cadastro:
 * Descrição: Implementação de uma interface de usuário para o cadastro de novos usuários.
 * Objetivo: Permitir que novos usuários forneçam as informações necessárias para criar uma conta.
@@ -41,12 +47,6 @@ _Requisitos:_
 * Opção para logout: Permitir que os usuários se desconectem de suas contas quando desejarem.
 * Expiração da sessão de login: Implementar uma política de expiração automática da sessão após um tempo determinado de inatividade, visando a segurança do usuário.
 * Usuários não logados devem ser redirecionados à página de login sempre que tentarem acessar uma rota restrita
-
-### Pacotes utilizados
-
-Para a realização da autenticação e cadastro, utilizamos a "gema" [Devise](https://github.com/heartcombo/devise/), implementada em Rails baseada no pacote [Warden](https://github.com/wardencommunity/warden). 
-
-A Devise permite a implementação do backend de todos os requisitos de cadastro e login. 
 
 ## Regras de Negócio:
 
