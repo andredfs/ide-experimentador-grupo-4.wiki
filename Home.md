@@ -88,7 +88,7 @@ Fica definido que o grupo utilizará uma branch por sprint, na qual serão commi
 - Foi gerada a documentação RDoc de todo o projeto
 - Foram implementados os arquivos de `step_definitions` para o Cucumber
 - Tanto para os testes rspec quanto para o Cucumber foram utilizados as gemas Faker e Factory Bot para simular a criação de usuários bem como a interação com as features
-- Atualizado quadro Kanban no [Zenhub](https://app.zenhub.com/workspaces/engineering-team-656d03e23b91290028f1d2dc?invite=KRQk5gpH11C1rRrA2cBdUYhV)
+- Migramos o quadro Kanban do Zenhub para o [Trello](https://trello.com/b/wqPvwzY2/engenharia-de-software)
 - Com isso, finalizou-se a implementação de todas as issues propostas, que funcionam corretamente na aplicação local e possuem cobertura de testes RSpec e Cucumber + Capybara
 
 ## Dificuldades e melhorias futuras:
