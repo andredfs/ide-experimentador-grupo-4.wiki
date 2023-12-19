@@ -75,8 +75,17 @@ Fica definido que o grupo utilizará uma branch por sprint, na qual serão commi
 - Foram resolvidas com sucesso as issues [#1](https://github.com/andredfs/ide-experimentador-grupo-4/issues/1), [#4](https://github.com/andredfs/ide-experimentador-grupo-4/issues/4), [#5](https://github.com/andredfs/ide-experimentador-grupo-4/issues/5) e [#6](https://github.com/andredfs/ide-experimentador-grupo-4/issues/6). Portanto, é possível a um usuário se cadastrar na plataforma, fazer login, redefinir sua senha e fazer logout.
 - Foi criado o [board no Zenhub](https://app.zenhub.com/workspaces/engineering-team-656d03e23b91290028f1d2dc?invite=KRQk5gpH11C1rRrA2cBdUYhV) para documentar o andamento do projeto
 - Não foi possível implementar os testes RSpec para as funcionalidades desenvolvidas devido a erros no Capybara enfrentados por todos os grupos
-
-### Próximos passos
+#### Próximos passos
 - Corrigir a configuração do tailwind e estilizar corretamente as páginas de acordo com o Figma
 - Resolver a configuração das ferramentas de testes para que seja possível implementar os testes unitários
 - Finalizar a implementação das issues [#3](https://github.com/andredfs/ide-experimentador-grupo-4/issues/3) e [#7](https://github.com/andredfs/ide-experimentador-grupo-4/issues/7)
+
+### Sprint 3:
+- Foram corrigidas todas as pendências da Sprint 2 documentadas acima
+- Foram criados os testes RSpec contemplando as features de cadastro e login, também considerando casos de falha
+  - Cadastro: criação de usuários e recuperação de senha
+  - Login: sign in e sign out do usuário
+- Foi gerada a documentação RDoc de todo o projeto
+- Foram implementados os arquivos de `step_definitions` para o Cucumber
+- Migramos a documentação do trabalho do Zenhub para o Github Projects
+- Com isso, finalizou-se a implementação de todas as issues propostas, que funcionam corretamente na aplicação local e possuem cobertura de testes RSpec e Cucumber + Capybara
