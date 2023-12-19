@@ -87,5 +87,5 @@ Fica definido que o grupo utilizará uma branch por sprint, na qual serão commi
   - Login: sign in e sign out do usuário
 - Foi gerada a documentação RDoc de todo o projeto
 - Foram implementados os arquivos de `step_definitions` para o Cucumber
-- Migramos a documentação do trabalho do Zenhub para o Github Projects
+- Atualizado quadro Kanban no [Zenhub](https://app.zenhub.com/workspaces/engineering-team-656d03e23b91290028f1d2dc?invite=KRQk5gpH11C1rRrA2cBdUYhV)
 - Com isso, finalizou-se a implementação de todas as issues propostas, que funcionam corretamente na aplicação local e possuem cobertura de testes RSpec e Cucumber + Capybara
