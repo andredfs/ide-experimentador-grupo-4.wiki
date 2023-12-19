@@ -87,5 +87,12 @@ Fica definido que o grupo utilizará uma branch por sprint, na qual serão commi
   - Login: sign in e sign out do usuário
 - Foi gerada a documentação RDoc de todo o projeto
 - Foram implementados os arquivos de `step_definitions` para o Cucumber
-- Migramos o quadro Kanban do Zenhub para o [Trello](https://trello.com/b/wqPvwzY2/engenharia-de-software)
+- Tanto para os testes rspec quanto para o Cucumber foram utilizados as gemas Faker e Factory Bot para simular a criação de usuários bem como a interação com as features
+- Atualizado quadro Kanban no [Zenhub](https://app.zenhub.com/workspaces/engineering-team-656d03e23b91290028f1d2dc?invite=KRQk5gpH11C1rRrA2cBdUYhV)
 - Com isso, finalizou-se a implementação de todas as issues propostas, que funcionam corretamente na aplicação local e possuem cobertura de testes RSpec e Cucumber + Capybara
+
+## Dificuldades e melhorias futuras:
+- A Maior dificuldade encontrada foi o acesso às rotas e métodos da gema Devise. Por questão de segurança, e gema não permite que o desenvolvedor acesse a lógica e os controladores das features com facilidade. Em particular, o Devise não permite que o Cucucmber e os componentes React enviem chamadas com método DELETE ou POST em diversas rotas. Por esse motivo, o inicializador da gema devise.rb foi modificado para permitir acessar métodos como sign_out por meio de request GET, o que não é ideal. Também por esse motivo, o teste Cucumber não é redirecionado imediatamente após efetuar um login com sucesso pois não consegue acessar o request POST, então o teste foi implementado de modo a forçar o redirecionamento à pagina inicial.
+- Não foi possivel rodar a análise ciclomática do Saikuro, provavelmente por problemas de versionamento
+- A segunda maior dificuldade foi o funcionamento do chromedriver para rodar os testes Cucumber no wsl 2. Por motivos ainda desconhecidos o Cucumber não consegue se conectar ao chromedriver e a saída utilizada foi instalar o chrome nativamente no wsl 2.
+- A documentação rdoc está incompleta devido a problemas com o env.rb que chama o chromedriver. Talvez devido ao mesmo problema acima, portanto o env.rb assim como todos os métodos que dependem deste arquivo estão incompletos no rdoc.
